@@ -1,0 +1,7 @@
+# WiFi name and password
+secrets.h
+
+# Windows and macOS files
+desktop.ini
+Thumbs.db
+.DS_Store
